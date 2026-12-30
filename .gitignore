@@ -1,0 +1,21 @@
+# Built binaries (distributed via GitHub Releases)
+DotBoard.exe
+*.exe
+*.dll
+*.pdb
+
+# Local user data & logs (never commit personal boards)
+board*.json
+*.tmp
+*.bak
+*.bak.json
+error.log
+*.log
+
+# IDE / build artifacts
+.vs/
+bin/
+obj/
+*.user
+Thumbs.db
+desktop.ini
